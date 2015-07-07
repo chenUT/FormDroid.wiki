@@ -26,5 +26,6 @@ To create a simple form with checkbox and text input form use the following json
   ]
 }
 ```
+sample screen shot
 
 
