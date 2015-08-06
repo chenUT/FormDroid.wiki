@@ -9,7 +9,7 @@ To create a simple form with checkbox and text input form use the following json
   "fields": [
     {   
       "@type": "text",
-      "fieldId": "sampletest",
+      "fieldId": "sampletext",
       "name": "Preferred Name"
     },
     {
