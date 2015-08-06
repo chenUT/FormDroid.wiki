@@ -1,6 +1,6 @@
-Welcome to the FormDroid wiki!
+#Welcome to the FormDroid wiki!
 
-#Example
+##Example
 To create a simple form with checkbox and text input form use the following json config
 
 ```json
